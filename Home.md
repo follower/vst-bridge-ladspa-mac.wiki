@@ -18,3 +18,9 @@
    > 
    > ~/Library/Audio/Plug-Ins/VST  
    > /Library/Audio/Plug-Ins/VST
+   >
+   > [...]
+   > 
+   > One thing that you may be running up against is that the Bridge will NOT
+   > load older CFM (or Mac OS 9) plugins such as Freeverb (the one that I found
+   > anyway) and all of the mda* plugs-ins. [Note: this applies to v1.0]
