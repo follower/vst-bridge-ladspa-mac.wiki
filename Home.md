@@ -5,6 +5,8 @@
 
  * September 2003 ["[Audacity-devel] LADSPA/VST bridge"](https://sourceforge.net/p/audacity/mailman/message/12718143/) (VST Enabler a.k.a. `ladspa-vst-bridge-0.1.0`)
 
+ * July 2006 ["[Audacity-devel] Any more current source for the VST enabler and 0.1.0?"](http://audacity-devel.narkive.com/Xo6TnqkT/any-more-current-source-for-the-vst-enabler-and-0-1-0)
+
  * August 2006 ["[audacity-devel] New experimental VST Bridge...a.k.a. VST Enabler"](http://audacity.238276.n2.nabble.com/New-experimental-VST-Bridge-a-k-a-VST-Enabler-td251340.html) ([mirror](https://sourceforge.net/p/audacity/mailman/message/15261076/))
 
  * September 2006 ["[Audacity-devel] VST Enabler for Windows is broken"](http://audacity-devel.narkive.com/3r2FlhEW/vst-enabler-for-windows-is-broken) ([partial mirror](http://thread.gmane.org/gmane.comp.audio.audacity.devel/12954)):
