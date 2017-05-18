@@ -24,3 +24,5 @@
    > One thing that you may be running up against is that the Bridge will NOT
    > load older CFM (or Mac OS 9) plugins such as Freeverb (the one that I found
    > anyway) and all of the mda* plugs-ins. [Note: this applies to v1.0]
+
+   *Note:* The message mentions [`http://www.audacityteam.org/vst/` (archived)](http://web.archive.org/web/20061230040037/http://www.audacityteam.org/vst/) which refers to a version "version 1.0, revision C - released October 9, 2006", so be aware that there are multiple "revisions" of "version 1.0". Unfortunately the `vst-bridge-1.0.tar.gz` file does not appear to be archived but the *previous* source for `ladspa-vst-bridge-0.1.0.tgz` *is* archived.
