@@ -5,7 +5,7 @@
 
  * September 2003 ["[Audacity-devel] LADSPA/VST bridge"](https://sourceforge.net/p/audacity/mailman/message/12718143/) (VST Enabler a.k.a. `ladspa-vst-bridge-0.1.0`)
 
- * August 2006 ["[audacity-devel] New experimental VST Bridge...a.k.a. VST Enabler"](http://audacity.238276.n2.nabble.com/New-experimental-VST-Bridge-a-k-a-VST-Enabler-td251340.html)
+ * August 2006 ["[audacity-devel] New experimental VST Bridge...a.k.a. VST Enabler"](http://audacity.238276.n2.nabble.com/New-experimental-VST-Bridge-a-k-a-VST-Enabler-td251340.html) ([mirror](https://sourceforge.net/p/audacity/mailman/message/15261076/))
 
  * November 2006 ["[Audacity-help] VST-Bridge regression on OS X PPC"](https://sourceforge.net/p/audacity/mailman/message/17907964/) (VST Bridge):
    > I redid the code since it had a couple of bugs, add a new VST control type,
