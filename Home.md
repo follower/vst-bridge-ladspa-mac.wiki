@@ -7,6 +7,8 @@
 
  * August 2006 ["[audacity-devel] New experimental VST Bridge...a.k.a. VST Enabler"](http://audacity.238276.n2.nabble.com/New-experimental-VST-Bridge-a-k-a-VST-Enabler-td251340.html) ([mirror](https://sourceforge.net/p/audacity/mailman/message/15261076/))
 
+ * September 2006 ["[Audacity-devel] Re: VST Enabler for Windows is broken"](http://thread.gmane.org/gmane.comp.audio.audacity.devel/12954)
+
  * November 2006 ["[Audacity-help] VST-Bridge regression on OS X PPC"](https://sourceforge.net/p/audacity/mailman/message/17907964/) (VST Bridge):
    > I redid the code since it had a couple of bugs, add a new VST control type,
    > and wanted to "clean" it up a bit.  I called it Bridge as it was a complete
