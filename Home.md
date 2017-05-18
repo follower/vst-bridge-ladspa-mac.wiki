@@ -3,5 +3,5 @@
 
 ### Historical mailing list posts about VST Enabler/Bridge
 
- * [[Audacity-devel] LADSPA/VST bridge ](https://sourceforge.net/p/audacity/mailman/message/12718143/) (2003 VST Enabler a.k.a. `ladspa-vst-bridge-0.1.0`)
+ * September 2003 [[Audacity-devel] LADSPA/VST bridge ](https://sourceforge.net/p/audacity/mailman/message/12718143/) (VST Enabler a.k.a. `ladspa-vst-bridge-0.1.0`)
  * 
