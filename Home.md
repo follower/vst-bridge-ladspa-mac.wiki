@@ -68,6 +68,8 @@
  * `symbiosis-au-vst`
      * <https://code.google.com/archive/p/symbiosis-au-vst/>
      * <https://github.com/danielmundt/symbiosis-au-vst>
+ * Plugwire
+     * <http://rekkerd.org/plugwire-windows-vst-plugins-on-your-mac/>
 
 ## Mac / General VST Host/Plugin development
 
