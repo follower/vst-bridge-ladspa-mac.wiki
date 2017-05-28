@@ -74,6 +74,7 @@
  * VST Enabler/Bridge
      * ["[Ardour] VST Support on Mac OS.x Intel"](https://community.ardour.org/node/3849)
      * ["Tips on How to Use Audacity VST Enabler"](https://imusic.aimersoft.com/edit-music/how-to-use-audacity-vst-enabler.html)
+ * ["[cw-discuss] Crossover - VST plugin support?"](http://discuss.crossover.codeweavers.narkive.com/eXkbJbPh/cw-discuss-crossover-vst-plugin-support)
 
 ## Mac / General VST Host/Plugin development
 
