@@ -65,7 +65,7 @@
  * <https://github.com/fedden/RenderMan> -- "Command line C++ and Python VST Host library" (uses JUCE)
  * <https://github.com/hordiales/ap-gen> -- "Audio plugins skeleton maker"
  * <http://www.hermannseib.com/english/vsthost.htm>
- * [How To Create VST Plugins? Information for those just getting started](http://www.kvraudio.com/forum/viewtopic.php?f=33&t=329696)
+ * ["How To Create VST Plugins? Information for those just getting started"](http://www.kvraudio.com/forum/viewtopic.php?f=33&t=329696)
  * Debugging
     * [dfx block test](http://destroyfx.smartelectronix.com/extras/#devtoolz) ([docs](http://destroyfx.smartelectronix.com/docs/block-test.html))
     * ["Simple VST plugin to test midi sync."](https://gist.github.com/gaspard/6448474)
