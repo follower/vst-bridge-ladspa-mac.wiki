@@ -43,7 +43,6 @@
 ## Linux --> Windows VST Bridges
 
  * <https://github.com/abique/vst-bridge>
- * 
 
 ## Mac / General VST Host/Plugin development
 
