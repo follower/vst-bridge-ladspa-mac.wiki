@@ -45,6 +45,7 @@
  * <https://github.com/abique/vst-bridge>
  * <https://github.com/phantom-code/airwave> -- "WINE-based VST bridge"
  * [`dssi-vst`](http://breakfastquay.com/dssi-vst/) -- Bridge via DSSI (Source: <https://github.com/falkTX/dssi-vst>)
+ * ["Using VST/VSTi Plugins In Linux"](http://quicktoots.linux-audio.com/toots/vst-plugins/) -- (historical)
 
 ## Mac / General VST Host/Plugin development
 
