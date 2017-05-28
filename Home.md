@@ -62,3 +62,4 @@
  * <http://www.hermannseib.com/english/vsthost.htm>
  * Debugging
     * [dfx block test](http://destroyfx.smartelectronix.com/extras/#devtoolz) ([docs](http://destroyfx.smartelectronix.com/docs/block-test.html))
+    * ["Simple VST plugin to test midi sync."](https://gist.github.com/gaspard/6448474)
