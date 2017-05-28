@@ -58,6 +58,7 @@
  * wacvst
     * <https://github.com/jerseycoder/wacvst> -- "wrap Windows native VSTs for use with Intel Mac OS X based VST hosts"
     * <https://sourceforge.net/projects/wacvst/>
+    * <http://syntheway.com/wacvst.htm>
  * VSTAU Manager
     * <http://syntheway.com/VSTAU.htm>
     * <https://www.kvraudio.com/product/vstau-manager-by-sethk>
