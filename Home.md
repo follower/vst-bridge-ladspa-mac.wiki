@@ -52,6 +52,11 @@
  * ["Using VST/VSTi Plugins In Linux"](http://quicktoots.linux-audio.com/toots/vst-plugins/) -- (historical)
  * <https://github.com/kmatheussen/vstserver> -- "Use vst plugins in linux. (First system in the linux audio world that did this.)" (<http://archive.notam02.no/arkiv/src/> -- source dump of various projects including `vstserver`)
 
+## Mac OS X --> Windows VST Bridges
+
+ * ["Win-to-OSX VST wrapper/adapter"](http://www.kvraudio.com/forum/viewtopic.php?f=33&t=249887) (see: [1](http://www.kvraudio.com/forum/viewtopic.php?p=4212682), [2](www.kvraudio.com/forum/viewtopic.php?f=33&t=249887&start=270), [3](https://www.kvraudio.com/forum/viewtopic.php?t=249887&start=180))
+
+
 ## Mac / General VST Host/Plugin development
 
  * <https://github.com/DDRBoxman/obs-vst> -- "Use VST plugins in OBS " (includes links to development information)
