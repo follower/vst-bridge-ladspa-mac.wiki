@@ -43,6 +43,7 @@
 ## Linux --> Windows VST Bridges
 
  * <https://github.com/abique/vst-bridge>
+ * <https://github.com/phantom-code/airwave> -- "WINE-based VST bridge"
 
 ## Mac / General VST Host/Plugin development
 
