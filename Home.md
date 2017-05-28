@@ -55,6 +55,9 @@
 ## Mac OS X --> Windows VST Bridges
 
  * ["Win-to-OSX VST wrapper/adapter"](http://www.kvraudio.com/forum/viewtopic.php?f=33&t=249887) (see: [1](http://www.kvraudio.com/forum/viewtopic.php?p=4212682), [2](www.kvraudio.com/forum/viewtopic.php?f=33&t=249887&start=270), [3](https://www.kvraudio.com/forum/viewtopic.php?t=249887&start=180) etc)
+ * wacvst
+    * <https://github.com/jerseycoder/wacvst> -- "wrap Windows native VSTs for use with Intel Mac OS X based VST hosts"
+    * <https://sourceforge.net/projects/wacvst/>
 
 
 ## Mac / General VST Host/Plugin development
