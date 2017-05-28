@@ -50,6 +50,7 @@
  * <https://github.com/phantom-code/airwave> -- "WINE-based VST bridge"
  * [`dssi-vst`](http://breakfastquay.com/dssi-vst/) -- Bridge via DSSI (Source: <https://github.com/falkTX/dssi-vst>)
  * ["Using VST/VSTi Plugins In Linux"](http://quicktoots.linux-audio.com/toots/vst-plugins/) -- (historical)
+ * <http://archive.notam02.no/arkiv/src/> -- source dump of various projects including `vstserver`
 
 ## Mac / General VST Host/Plugin development
 
