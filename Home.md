@@ -54,3 +54,4 @@
  * <https://github.com/audacity/audacity/tree/master/src/effects/VST> -- Source for Audacity's current "native" support for VST effects including on OS X.
  * <https://github.com/fedden/RenderMan> -- "Command line C++ and Python VST Host library" (uses JUCE)
  * <https://github.com/hordiales/ap-gen> -- "Audio plugins skeleton maker"
+ * <http://www.hermannseib.com/english/vsthost.htm>
