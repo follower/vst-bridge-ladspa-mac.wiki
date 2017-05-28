@@ -70,6 +70,7 @@
      * <https://github.com/danielmundt/symbiosis-au-vst>
  * Plugwire
      * <http://rekkerd.org/plugwire-windows-vst-plugins-on-your-mac/>
+     * ["Add your fave Win VST plugins to the mix"](http://diaphone.blogspot.co.nz/2010/12/11.html)
 
 ## Mac / General VST Host/Plugin development
 
