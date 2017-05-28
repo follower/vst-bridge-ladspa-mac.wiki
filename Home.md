@@ -48,4 +48,4 @@
 ## Mac / General VST Host/Plugin development
 
  * <https://github.com/DDRBoxman/obs-vst> -- "Use VST plugins in OBS " (includes links to development information)
- * ["How to make your own VST host"](http://teragonaudio.com/article/How-to-make-your-own-VST-host.html) -- "written for both Windows and Mac OS X developers"
+ * ["How to make your own VST host"](http://teragonaudio.com/article/How-to-make-your-own-VST-host.html) -- "written for both Windows and Mac OS X developers" and includes specific steps & example code.
