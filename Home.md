@@ -72,8 +72,8 @@
      * <http://rekkerd.org/plugwire-windows-vst-plugins-on-your-mac/>
      * ["Add your fave Win VST plugins to the mix"](http://diaphone.blogspot.co.nz/2010/12/11.html)
  * VST Enabler/Bridge
-     * ["[Ardour]VST Support on Mac OS.x Intel"](https://community.ardour.org/node/3849)
-     * "Tips on How to Use Audacity VST Enabler": https://imusic.aimersoft.com/edit-music/how-to-use-audacity-vst-enabler.html
+     * ["[Ardour] VST Support on Mac OS.x Intel"](https://community.ardour.org/node/3849)
+     * ["Tips on How to Use Audacity VST Enabler"](https://imusic.aimersoft.com/edit-music/how-to-use-audacity-vst-enabler.html)
 
 ## Mac / General VST Host/Plugin development
 
