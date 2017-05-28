@@ -60,3 +60,5 @@
  * <https://github.com/fedden/RenderMan> -- "Command line C++ and Python VST Host library" (uses JUCE)
  * <https://github.com/hordiales/ap-gen> -- "Audio plugins skeleton maker"
  * <http://www.hermannseib.com/english/vsthost.htm>
+ * Debugging
+    * [dfx block test](http://destroyfx.smartelectronix.com/extras/#devtoolz) ([docs](http://destroyfx.smartelectronix.com/docs/block-test.html))
