@@ -44,6 +44,7 @@
 
  * <https://github.com/abique/vst-bridge>
  * <https://github.com/phantom-code/airwave> -- "WINE-based VST bridge"
+ * [`dssi-vst`](http://breakfastquay.com/dssi-vst/) -- Bridge via DSSI
 
 ## Mac / General VST Host/Plugin development
 
