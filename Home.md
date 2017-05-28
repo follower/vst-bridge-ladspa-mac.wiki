@@ -63,6 +63,9 @@
     * <https://www.kvraudio.com/product/vstau-manager-by-sethk>
     * <https://bitbucket.org/sethk/vstau/>
     * <http://mac.softpedia.com/get/Audio/VSTAU-Manager.shtml>
+ * `symbiosis-au-vst`
+     * <https://code.google.com/archive/p/symbiosis-au-vst/>
+     * <https://github.com/danielmundt/symbiosis-au-vst>
 
 ## Mac / General VST Host/Plugin development
 
