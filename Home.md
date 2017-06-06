@@ -1,5 +1,8 @@
 # vst-bridge-ladspa-mac Wiki
 
+# LMMS VST(i) on Mac OS X related issues
+
+ * [LinuxVST [native] support #416](https://github.com/LMMS/lmms/issues/416)
 
 ## Historical mailing list posts about VST Enabler/Bridge
 
