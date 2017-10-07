@@ -2,6 +2,7 @@
 
 # LMMS VST(i) on Mac OS X related issues
 
+ * [VST plugins on OS X (Apple) #698](https://github.com/LMMS/lmms/issues/698)
  * [LinuxVST [native] support #416](https://github.com/LMMS/lmms/issues/416)
  * [Carla support for OSX #2689](https://github.com/LMMS/lmms/issues/2689) -- I hadn't realised that Carla can run on OS X without Jack (until I started it one day without Jack running and it made sound :D ). As Carla has support for VST(i)s it might be another (albeit roundabout) option. 
 
