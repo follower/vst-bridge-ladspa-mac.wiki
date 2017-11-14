@@ -91,6 +91,7 @@
  * <http://www.hermannseib.com/english/vsthost.htm>
  * ["How To Create VST Plugins? Information for those just getting started"](http://www.kvraudio.com/forum/viewtopic.php?f=33&t=329696)
  * <https://github.com/AuburnSounds/dplug> -- "library for creating native audio plugins (VST / AU) as simply as possible."
+ * <http://martin-finke.de/blog/tags/making_audio_plugins.html>
  * Debugging
     * [dfx block test](http://destroyfx.smartelectronix.com/extras/#devtoolz) ([docs](http://destroyfx.smartelectronix.com/docs/block-test.html))
     * ["Simple VST plugin to test midi sync."](https://gist.github.com/gaspard/6448474)
