@@ -99,6 +99,7 @@
  * <https://www.taletn.com/wdl/> -- "WDL/IPlug 'Tale' Edition"
  * <http://blog.audio-tk.com/2009/12/01/vst-plugin-again-reloaded-with-a-qt-gui/>
  * <https://github.com/rbarreiros/vstboard>
+ * "[[QTBUG-11934] When using a plugin in a VST host application on Mac then it will crash either when loading the plugin or when trying to interact with it](https://bugreports.qt.io/browse/QTBUG-11934)"
  * Debugging
     * [dfx block test](http://destroyfx.smartelectronix.com/extras/#devtoolz) ([docs](http://destroyfx.smartelectronix.com/docs/block-test.html))
     * ["Simple VST plugin to test midi sync."](https://gist.github.com/gaspard/6448474)
