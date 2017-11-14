@@ -93,7 +93,7 @@
  * <https://github.com/AuburnSounds/dplug> -- "library for creating native audio plugins (VST / AU) as simply as possible."
  * <http://martin-finke.de/blog/tags/making_audio_plugins.html>
  * <https://github.com/mbrucher/QtVST> -- "set of VST plugins with a Qt interface"
- * <http://vokicodder.blogspot.co.nz/2009/04/vst-plugins-with-qt-user-interface.html>
+ * <http://vokicodder.blogspot.co.nz/2009/04/vst-plugins-with-qt-user-interface.html> / <http://canvoki.net/coder/blog/2009-04-06-vst-plugins-with-qt-user-interface.html>
  * <https://www.cockos.com/wdl/> -- "free and open source C++ library that is designed to be easily used by other code" (not VST specific)
  * <https://github.com/olilarkin/wdl-ol> -- "simple-to-use C++ framework for developing cross platform audio plugins and targeting multiple plugin APIs with the same code. VST / VST3 / Audiounit / RTAS / AAX (Native) formats supported"
  * <https://www.taletn.com/wdl/> -- "WDL/IPlug 'Tale' Edition"
