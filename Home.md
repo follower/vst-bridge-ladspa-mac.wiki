@@ -95,6 +95,7 @@
  * <https://github.com/mbrucher/QtVST> -- "set of VST plugins with a Qt interface"
  * <http://vokicodder.blogspot.co.nz/2009/04/vst-plugins-with-qt-user-interface.html>
  * <https://www.cockos.com/wdl/> -- "free and open source C++ library that is designed to be easily used by other code" (not VST specific)
+ * <https://github.com/olilarkin/wdl-ol> -- "simple-to-use C++ framework for developing cross platform audio plugins and targeting multiple plugin APIs with the same code. VST / VST3 / Audiounit / RTAS / AAX (Native) formats supported"
  * Debugging
     * [dfx block test](http://destroyfx.smartelectronix.com/extras/#devtoolz) ([docs](http://destroyfx.smartelectronix.com/docs/block-test.html))
     * ["Simple VST plugin to test midi sync."](https://gist.github.com/gaspard/6448474)
